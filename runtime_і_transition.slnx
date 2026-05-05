@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="L09.Tasks.csproj" />
+  <Project Path="task1/Task1.Codegen.csproj" />
+  <Project Path="task2/Task2.TestCodegen.csproj" />
+  <Project Path="task5/FsmGenCli.csproj" />
+</Solution>

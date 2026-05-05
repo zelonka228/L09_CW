@@ -1,0 +1,11 @@
+D:\MetaPrograming\С#meta_dz\runtime_і_transition\bin\Debug\net10.0\L09.Tasks.deps.json
+D:\MetaPrograming\С#meta_dz\runtime_і_transition\bin\Debug\net10.0\L09.Tasks.dll
+D:\MetaPrograming\С#meta_dz\runtime_і_transition\bin\Debug\net10.0\L09.Tasks.pdb
+D:\MetaPrograming\С#meta_dz\runtime_і_transition\obj\Debug\net10.0\L09.Tasks.GeneratedMSBuildEditorConfig.editorconfig
+D:\MetaPrograming\С#meta_dz\runtime_і_transition\obj\Debug\net10.0\L09.Tasks.AssemblyInfoInputs.cache
+D:\MetaPrograming\С#meta_dz\runtime_і_transition\obj\Debug\net10.0\L09.Tasks.AssemblyInfo.cs
+D:\MetaPrograming\С#meta_dz\runtime_і_transition\obj\Debug\net10.0\L09.Tasks.csproj.CoreCompileInputs.cache
+D:\MetaPrograming\С#meta_dz\runtime_і_transition\obj\Debug\net10.0\L09.Tasks.dll
+D:\MetaPrograming\С#meta_dz\runtime_і_transition\obj\Debug\net10.0\refint\L09.Tasks.dll
+D:\MetaPrograming\С#meta_dz\runtime_і_transition\obj\Debug\net10.0\L09.Tasks.pdb
+D:\MetaPrograming\С#meta_dz\runtime_і_transition\obj\Debug\net10.0\ref\L09.Tasks.dll

@@ -1,0 +1,17 @@
+{
+  "machineId": "SupportTicketFlow",
+  "version": "1.0.0",
+  "states": ["New", "Assigned", "InProgress", "WaitingCustomer", "Resolved", "Closed"],
+  "events": ["Assign", "StartWork", "AskCustomer", "CustomerReply", "Resolve", "Close", "Reopen"],
+  "initial": "New",
+  "unknownPolicy": "fail-fast",
+  "transitions": [
+    { "from": "New", "event": "Assign", "to": "Assigned" },
+    { "from": "Assigned", "event": "StartWork", "to": "InProgress" },
+    { "from": "InProgress", "event": "AskCustomer", "to": "WaitingCustomer" },
+    { "from": "WaitingCustomer", "event": "CustomerReply", "to": "InProgress" },
+    { "from": "InProgress", "event": "Resolve", "to": "Resolved" },
+    { "from": "Resolved", "event": "Close", "to": "Closed" },
+    { "from": "Closed", "event": "Reopen", "to": "Assigned" }
+  ]
+}

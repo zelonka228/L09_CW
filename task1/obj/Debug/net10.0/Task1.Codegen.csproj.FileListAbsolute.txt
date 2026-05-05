@@ -1,0 +1,15 @@
+D:\MetaPrograming\С#meta_dz\runtime_і_transition\task1\bin\Debug\net10.0\warehouse_flow_fsm.json
+D:\MetaPrograming\С#meta_dz\runtime_і_transition\task1\bin\Debug\net10.0\Task1.Codegen.exe
+D:\MetaPrograming\С#meta_dz\runtime_і_transition\task1\bin\Debug\net10.0\Task1.Codegen.deps.json
+D:\MetaPrograming\С#meta_dz\runtime_і_transition\task1\bin\Debug\net10.0\Task1.Codegen.runtimeconfig.json
+D:\MetaPrograming\С#meta_dz\runtime_і_transition\task1\bin\Debug\net10.0\Task1.Codegen.dll
+D:\MetaPrograming\С#meta_dz\runtime_і_transition\task1\bin\Debug\net10.0\Task1.Codegen.pdb
+D:\MetaPrograming\С#meta_dz\runtime_і_transition\task1\obj\Debug\net10.0\Task1.Codegen.GeneratedMSBuildEditorConfig.editorconfig
+D:\MetaPrograming\С#meta_dz\runtime_і_transition\task1\obj\Debug\net10.0\Task1.Codegen.AssemblyInfoInputs.cache
+D:\MetaPrograming\С#meta_dz\runtime_і_transition\task1\obj\Debug\net10.0\Task1.Codegen.AssemblyInfo.cs
+D:\MetaPrograming\С#meta_dz\runtime_і_transition\task1\obj\Debug\net10.0\Task1.Codegen.csproj.CoreCompileInputs.cache
+D:\MetaPrograming\С#meta_dz\runtime_і_transition\task1\obj\Debug\net10.0\Task1.Codegen.dll
+D:\MetaPrograming\С#meta_dz\runtime_і_transition\task1\obj\Debug\net10.0\refint\Task1.Codegen.dll
+D:\MetaPrograming\С#meta_dz\runtime_і_transition\task1\obj\Debug\net10.0\Task1.Codegen.pdb
+D:\MetaPrograming\С#meta_dz\runtime_і_transition\task1\obj\Debug\net10.0\Task1.Codegen.genruntimeconfig.cache
+D:\MetaPrograming\С#meta_dz\runtime_і_transition\task1\obj\Debug\net10.0\ref\Task1.Codegen.dll

@@ -1,0 +1,15 @@
+{
+  "machineId": "PaymentRetryFlow",
+  "version": "1.0.0",
+  "states": ["Created", "Authorized", "RetryScheduled", "Captured", "Failed"],
+  "events": ["Authorize", "ScheduleRetry", "RetrySuccess", "RetryFailed", "Capture"],
+  "initial": "Created",
+  "unknownPolicy": "fail-fast",
+  "transitions": [
+    { "from": "Created", "event": "Authorize", "to": "Authorized" },
+    { "from": "Created", "event": "ScheduleRetry", "to": "RetryScheduled" },
+    { "from": "RetryScheduled", "event": "RetrySuccess", "to": "Authorized" },
+    { "from": "RetryScheduled", "event": "RetryFailed", "to": "Failed" },
+    { "from": "Authorized", "event": "Capture", "to": "Captured" }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "machineId": "WarehouseFlow",
+  "version": "1.0.0",
+  "states": ["Draft", "Reserved", "Picking", "Packed", "Shipped", "Delivered", "Cancelled"],
+  "events": ["Reserve", "StartPicking", "Pack", "Ship", "Deliver", "Cancel", "ReturnToDraft"],
+  "initial": "Draft",
+  "unknownPolicy": "fail-fast",
+  "transitions": [
+    { "from": "Draft", "event": "Reserve", "to": "Reserved" },
+    { "from": "Reserved", "event": "StartPicking", "to": "Picking" },
+    { "from": "Picking", "event": "Pack", "to": "Packed" },
+    { "from": "Packed", "event": "Ship", "to": "Shipped" },
+    { "from": "Shipped", "event": "Deliver", "to": "Delivered" },
+    { "from": "Reserved", "event": "Cancel", "to": "Cancelled" },
+    { "from": "Cancelled", "event": "ReturnToDraft", "to": "Draft" }
+  ]
+}

@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <EnableDefaultNoneItems>false</EnableDefaultNoneItems>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="task1/**/*" Exclude="task1/**/bin/**;task1/**/obj/**" />
+    <None Include="task2/**/*" Exclude="task2/**/bin/**;task2/**/obj/**" />
+    <None Include="task3/**/*" Exclude="task3/**/bin/**;task3/**/obj/**" />
+    <None Include="task4/**/*" Exclude="task4/**/bin/**;task4/**/obj/**" />
+    <None Include="task5/**/*" Exclude="task5/**/bin/**;task5/**/obj/**" />
+    <None Include="README_L09.md" />
+  </ItemGroup>
+
+</Project>

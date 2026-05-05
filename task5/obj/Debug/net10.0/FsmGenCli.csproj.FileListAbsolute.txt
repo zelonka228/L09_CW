@@ -1,0 +1,17 @@
+D:\MetaPrograming\С#meta_dz\runtime_і_transition\task5\bin\Debug\net10.0\models\payment_retry_fsm.json
+D:\MetaPrograming\С#meta_dz\runtime_і_transition\task5\bin\Debug\net10.0\models\support_ticket_fsm.json
+D:\MetaPrograming\С#meta_dz\runtime_і_transition\task5\bin\Debug\net10.0\models\warehouse_flow_fsm.json
+D:\MetaPrograming\С#meta_dz\runtime_і_transition\task5\bin\Debug\net10.0\FsmGenCli.exe
+D:\MetaPrograming\С#meta_dz\runtime_і_transition\task5\bin\Debug\net10.0\FsmGenCli.deps.json
+D:\MetaPrograming\С#meta_dz\runtime_і_transition\task5\bin\Debug\net10.0\FsmGenCli.runtimeconfig.json
+D:\MetaPrograming\С#meta_dz\runtime_і_transition\task5\bin\Debug\net10.0\FsmGenCli.dll
+D:\MetaPrograming\С#meta_dz\runtime_і_transition\task5\bin\Debug\net10.0\FsmGenCli.pdb
+D:\MetaPrograming\С#meta_dz\runtime_і_transition\task5\obj\Debug\net10.0\FsmGenCli.GeneratedMSBuildEditorConfig.editorconfig
+D:\MetaPrograming\С#meta_dz\runtime_і_transition\task5\obj\Debug\net10.0\FsmGenCli.AssemblyInfoInputs.cache
+D:\MetaPrograming\С#meta_dz\runtime_і_transition\task5\obj\Debug\net10.0\FsmGenCli.AssemblyInfo.cs
+D:\MetaPrograming\С#meta_dz\runtime_і_transition\task5\obj\Debug\net10.0\FsmGenCli.csproj.CoreCompileInputs.cache
+D:\MetaPrograming\С#meta_dz\runtime_і_transition\task5\obj\Debug\net10.0\FsmGenCli.dll
+D:\MetaPrograming\С#meta_dz\runtime_і_transition\task5\obj\Debug\net10.0\refint\FsmGenCli.dll
+D:\MetaPrograming\С#meta_dz\runtime_і_transition\task5\obj\Debug\net10.0\FsmGenCli.pdb
+D:\MetaPrograming\С#meta_dz\runtime_і_transition\task5\obj\Debug\net10.0\FsmGenCli.genruntimeconfig.cache
+D:\MetaPrograming\С#meta_dz\runtime_і_transition\task5\obj\Debug\net10.0\ref\FsmGenCli.dll
